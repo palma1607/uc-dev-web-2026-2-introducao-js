@@ -4,9 +4,23 @@
 
         <script src="./scripts/app.js"></script>
 
+        <style>
+
+            h1{
+                color: blue;
+                font-size: medium;
+            }
+
+            #input-guest-name{
+                color: brown;
+            }
+
+
+        </style>
+
     </head>
 
-    <body>
+    <body onload="loadFromLocalStorage()">
 
         <!--  Comentários -->
 
@@ -26,6 +40,8 @@
 
         <br/>
         <br/>
+
+        <h1>Convidados</h1>
 
         <ul id="list-guests"></ul>
 
